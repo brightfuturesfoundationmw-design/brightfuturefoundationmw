@@ -1,0 +1,15 @@
+BRIGHT FUTURES FOUNDATION — WEBSITE PACKAGE
+
+This ZIP contains website source files only (HTML, CSS, JavaScript, images, content and deployment configuration).
+
+Included updates:
+- Corrected Chrissy Chawanda and Innocent Ghandi Msukwa photograph/name mapping using the corrected team photo set.
+- Added Clement Mlera's supplied photograph and Communications Officer title.
+- Added Mary Dossi's supplied photograph and Finance Officer title.
+- Updated Mary Dossi's display name spelling.
+- Retained the Volunteers directory and Feedback page.
+- Retained the official Facebook page link.
+- Added WhatsApp icon links to https://wa.me/265995146462.
+- Existing website pages, logo, programme images and publishing workflow retained.
+
+The website has not been deployed by this ZIP creation.
