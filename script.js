@@ -1,5 +1,12 @@
 document.addEventListener('DOMContentLoaded',function(){
  const header=document.querySelector('header'), menu=document.querySelector('.menu');
+ // Homepage background slideshow: images stay behind the welcome copy and crossfade in place.
+ const heroSlides=[...document.querySelectorAll('.programme-hero-slideshow .hero-slide')];
+ if(heroSlides.length>1&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let heroIndex=0;
+  window.setInterval(()=>{heroSlides[heroIndex].classList.remove('is-active');heroIndex=(heroIndex+1)%heroSlides.length;heroSlides[heroIndex].classList.add('is-active')},5200);
+ }
+
  if(menu) menu.addEventListener('click',()=>header.classList.toggle('mobile-open'));
  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>header.classList.remove('mobile-open')));
  const year=document.querySelector('#year'); if(year) year.textContent=new Date().getFullYear();
